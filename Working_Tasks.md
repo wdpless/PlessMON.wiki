@@ -1,7 +1,7 @@
 ### This is the way forward
 | Current Task 								| Initiated	| Completed	| Solution	| Notes			|
 |-------------------------------------------|-----------|-----------|-----------|---------------|
-| - [ ] Get-Harddrive function				| 10APR18	|           |			|				|
+| -[ ] Get-Harddrive function				| 10APR18	|           |			|				|
 #
 | Project Preparation						| Initiated	| Completed	| Solution	| Notes			|
 |-------------------------------------------|-----------|-----------|-----------|---------------|
