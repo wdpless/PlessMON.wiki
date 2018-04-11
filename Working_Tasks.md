@@ -2,7 +2,9 @@
 | Current Task 								| Initiated	| Completed	| Solution	| Notes			|
 |-------------------------------------------|-----------|-----------|-----------|---------------|
 |- [ ] Get-Harddrive function				| 10APR18	|           |			|				|
+#
 | Project Preparation						|			|			|			|				|
+|-------------------------------------------|-----------|-----------|-----------|---------------|
 |- [ ] Find suitable Database				|03/28/2018	|			|			|				|
 |- [ ] Create PlessMON-Server				|04/10/2018	|			|			|				|
 |- [ ] Create publish function for agent	|04/10/2018	|			|			|				|
